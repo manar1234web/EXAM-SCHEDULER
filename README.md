@@ -23,43 +23,58 @@ An interactive **Streamlit** application for generating conflict-free exam sched
 ### ☀️ Light Mode
 
 #### Arabic
-* **Home Screen:** `home-light-ar.png.png`
-* **Levels Add & Delete:** `levels-add-delete-ar.png.png`
-* **Students Add & Delete:** `students-add-delete-ar.png.png`
-* **Rooms Management:** `rooms-managear.png.png`
-* **Rooms Table:** `rooms-table-ar.png.png`
-* **Courses (First):** `courses-first-ar.png.png`
-* **Courses (Second):** `courses-second-ar.png.png`
-* **Schedule Result:** `schedule-result-ar.png.png`
+* **Home (`home-ar-light`):**
+  ![Home (`home-ar-light`)](1..png)
+* **Levels & Students Manage (`levels-students-manage-ar-light`):**
+  ![Levels & Students Manage (`levels-students-manage-ar-light`)](02.png)
+* **Rooms Manage & Table (`rooms-manage-table-ar-light`):**
+  ![Rooms Manage & Table (`rooms-manage-table-ar-light`)](03.png)
+* **Courses Manage & Cards (`courses-manage-cards-ar-light`):**
+  ![Courses Manage & Cards (`courses-manage-cards-ar-light`)](04.png)
+* **Schedule Result & Stats (`schedule-result-stats-ar-light`):**
+  ![Schedule Result & Stats (`schedule-result-stats-ar-light`)](05.png)
 
 #### English
-* **Home Screen:** `home-light-en.png.png`
-* **Levels Management:** `levels-manage-en.png.png`
-* **Rooms Management:** `rooms-manage-en.png.png`
-* **Rooms Table:** `rooms-table-en.png.png`
-* **Course Card:** `courses-card-en.png.png`
-* **Schedule Result:** `schedule-result-en.png.png`
+* **Home (`home-en-light`):**
+  ![Home (`home-en-light`)](06.png)
+* **Levels & Students Manage (`levels-students-manage-en-light`):**
+  ![Levels & Students Manage (`levels-students-manage-en-light`)](07.png)
+* **Rooms Manage & Table (`rooms-manage-table-en-light`):**
+  ![Rooms Manage & Table (`rooms-manage-table-en-light`)](08.png)
+* **Courses Manage & Cards (`courses-manage-cards-en-light`):**
+  ![Courses Manage & Cards (`courses-manage-cards-en-light`)](09.png)
+* **Schedule Result & Stats (`schedule-result-stats-en-light`):**
+  ![Schedule Result & Stats (`schedule-result-stats-en-light`)](10.png)
 
 ---
 
 ### 🌙 Dark Mode
 
 #### Arabic
-* **Home Screen:** `home-dark-ar.png.png`
-* **Levels & Students Management:** `levels-students-manage-ar-dark.png.png`
-* **Rooms Management & Table:** `rooms-manage-table-ar-dark.png.png`
-* **Courses Management & Cards:** `courses-manage-cards-ar-dark.png.png`
-* **Schedule Result & Stats:** `schedule-result-stats-ar-dark.png.png`
+* **Home (`home-ar-dark`):**
+  ![Home (`home-ar-dark`)](home-dark-ar.png.png)
+* **Levels & Students Manage (`levels-students-manage-ar-dark`):**
+  ![Levels & Students Manage (`levels-students-manage-ar-dark`)](levels-students-manage-ar-dark.png.png)
+* **Rooms Manage & Table (`rooms-manage-table-ar-dark`):**
+  ![Rooms Manage & Table (`rooms-manage-table-ar-dark`)](rooms-manage-table-ar-dark.png.png)
+* **Courses Manage & Cards (`courses-manage-cards-ar-dark`):**
+  ![Courses Manage & Cards (`courses-manage-cards-ar-dark`)](courses-manage-cards-ar-dark.png.png)
+* **Schedule Result & Stats (`schedule-result-stats-ar-dark`):**
+  ![Schedule Result & Stats (`schedule-result-stats-ar-dark`)](schedule-result-stats-ar-dark.png.png)
 
 #### English
-* **Home Screen:** `home-dark-en.png.png`
-* **Levels Management:** `levels-manage-dark-en.png.png`
-* **Rooms Management:** `rooms-manage-dark-en.png.png`
-* **Courses Management:** `courses-manage-dark-en.png.png`
-* **Schedule Result:** `schedule-result-dark-en.png.png`
+* **Home (`home-en-dark`):**
+  ![Home (`home-en-dark`)](home-dark-en.png.png)
+* **Levels & Students Manage (`levels-manage-dark-en`):**
+  ![Levels & Students Manage (`levels-manage-dark-en`)](levels-manage-dark-en.png.png)
+* **Rooms Manage & Table (`rooms-manage-dark-en`):**
+  ![Rooms Manage & Table (`rooms-manage-dark-en`)](rooms-manage-dark-en.png.png)
+* **Courses Manage & Cards (`courses-manage-dark-en`):**
+  ![Courses Manage & Cards (`courses-manage-dark-en`)](courses-manage-dark-en.png.png)
+* **Schedule Result & Stats (`schedule-result-dark-en`):**
+  ![Schedule Result & Stats (`schedule-result-dark-en`)](schedule-result-dark-en.png.png)
 
 </details>
-
 
 ---
 
