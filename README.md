@@ -23,38 +23,43 @@ An interactive **Streamlit** application for generating conflict-free exam sched
 ### ☀️ Light Mode
 
 #### Arabic
-* **Home Screen:** `home-ar-light.png`
-* **Levels & Students Management:** `levels-students-manage-ar-light.png`
-* **Rooms Management & Table:** `rooms-manage-table-ar-light.png`
-* **Courses Management & Cards:** `courses-manage-cards-ar-light.png`
-* **Generated Schedule & Stats:** `schedule-result-stats-ar-light.png`
+* **Home Screen:** `home-light-ar.png.png`
+* **Levels Add & Delete:** `levels-add-delete-ar.png.png`
+* **Students Add & Delete:** `students-add-delete-ar.png.png`
+* **Rooms Management:** `rooms-managear.png.png`
+* **Rooms Table:** `rooms-table-ar.png.png`
+* **Courses (First):** `courses-first-ar.png.png`
+* **Courses (Second):** `courses-second-ar.png.png`
+* **Schedule Result:** `schedule-result-ar.png.png`
 
 #### English
-* **Home Screen:** `home-en-light.png`
-* **Levels & Students Management:** `levels-students-manage-en-light.png`
-* **Rooms Management & Table:** `rooms-manage-table-en-light.png`
-* **Courses Management & Cards:** `courses-manage-cards-en-light.png`
-* **Generated Schedule & Stats:** `schedule-result-stats-en-light.png`
+* **Home Screen:** `home-light-en.png.png`
+* **Levels Management:** `levels-manage-en.png.png`
+* **Rooms Management:** `rooms-manage-en.png.png`
+* **Rooms Table:** `rooms-table-en.png.png`
+* **Course Card:** `courses-card-en.png.png`
+* **Schedule Result:** `schedule-result-en.png.png`
 
 ---
 
 ### 🌙 Dark Mode
 
 #### Arabic
-* **Home Screen:** `home-ar-dark.png`
-* **Levels & Students Management:** `levels-students-manage-ar-dark.png`
-* **Rooms Management & Table:** `rooms-manage-table-ar-dark.png`
-* **Courses Management & Cards:** `courses-manage-cards-ar-dark.png`
-* **Generated Schedule & Stats:** `schedule-result-stats-ar-dark.png`
+* **Home Screen:** `home-dark-ar.png.png`
+* **Levels & Students Management:** `levels-students-manage-ar-dark.png.png`
+* **Rooms Management & Table:** `rooms-manage-table-ar-dark.png.png`
+* **Courses Management & Cards:** `courses-manage-cards-ar-dark.png.png`
+* **Schedule Result & Stats:** `schedule-result-stats-ar-dark.png.png`
 
 #### English
-* **Home Screen:** `home-en-dark.png`
-* **Levels & Students Management:** `levels-students-manage-en-dark.png`
-* **Rooms Management & Table:** `rooms-manage-table-en-dark.png`
-* **Courses Management & Cards:** `courses-manage-cards-en-dark.png`
-* **Generated Schedule & Stats:** `schedule-result-stats-en-dark.png`
+* **Home Screen:** `home-dark-en.png.png`
+* **Levels Management:** `levels-manage-dark-en.png.png`
+* **Rooms Management:** `rooms-manage-dark-en.png.png`
+* **Courses Management:** `courses-manage-dark-en.png.png`
+* **Schedule Result:** `schedule-result-dark-en.png.png`
 
 </details>
+
 
 ---
 
